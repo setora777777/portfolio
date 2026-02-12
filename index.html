@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio showcasing creative design and development work">
+    <title>Portfolio - Graphic Designer & Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="space"></div>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">PORTFOLIO</span>
+                <span class="logo-year">2026</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-subtitle">Creative Developer</p>
+                <h1 class="hero-title">
+                    <span class="title-line">PORT</span>
+                    <span class="title-line title-outline">FOLIO</span>
+                </h1>
+                <p class="hero-description">Har bir loyiha — bu tajriba, har bir kod satri esa mukammallikka bir qadam.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+            <div class="hero-label">
+                <span>PROGRAMM</span>
+                <span class="arrow">↗</span>
+                <span>INNOVATION</span>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <div class="image-placeholder">
+                            <svg width="200" height="200" viewBox="0 0 200 200" fill="none">
+                                
+                                <defs>
+                                    <linearGradient id="gradient1" x1="0" y1="0" x2="200" y2="200">
+                                        <stop offset="0%" stop-color="#D4A574" />
+                                        <stop offset="100%" stop-color="#8B6F47" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">About Me</h2>
+                    <h3 class="about-name">Sitora Latipova</h3>
+                    <p class="about-description">
+                        Men web dasturlash yo‘nalishida faoliyat yurituvchi, zamonaviy va funksional web-yechimlar yaratishga ixtisoslashgan dasturchiman. Loyihalarda toza va samarali kod yozish, responsive dizayn hamda foydalanuvchi tajribasini yaxshilashga alohida e’tibor beraman. Doimiy rivojlanish va yangi texnologiyalarni o‘zlashtirish orqali sifatli natijalarga erishishni maqsad qilganman.
+                    </p>
+
+                    <div class="info-grid">
+                        <div class="info-block">
+                            <h4>Education</h4>
+                            <p>Bachelor of Design</p>
+                            <p class="info-detail">Sensorika, 2025</p>
+                        </div>
+                        <div class="info-block">
+                            <h4>Skills</h4>
+                            <div class="skill-tags">
+                                <span>KS</span>
+                                <span>Frontend</span>
+                                <span>JS</span>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                        <div class="info-block">
+                            <h4>Contact</h4>
+                            <p>sitoraltpv@gmail.com</p>
+                            <p class="info-detail">+998 95 661 02 10</p>
+                        </div>
+                        <div class="info-block">
+                            <h4>Language</h4>
+                            <p>Uzbek</p>
+                            <p>Turkish</p>
+                            <p>Russian</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">A collection of my recent work and creative explorations</p>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card" data-category="web">
+                    <div id="ish1" class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openProjectModal(0)">
+                                <a href="https://setora777777.github.io/Clluodi/">kirish</a>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Cinema</div>
+                        <h3 class="project-title">Project 1</h3>
+                        <p class="project-description">Brief description of your project goes here</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card" data-category="branding">
+                    <div id="ish2" class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openProjectModal(1)">
+                                <a href=" https://setora777777.github.io/asl.media/">kirish</a>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Movie</div>
+                        <h3 class="project-title">Project 2</h3>
+                        <p class="project-description">Brief description of your project goes here</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card" data-category="design">
+                    <div id="ish3" class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openProjectModal(2)">
+                                <a href="https://setora777777.github.io/todol/">kirish</a>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">To do list</div>
+                        <h3 class="project-title">Project 3</h3>
+                        <p class="project-description">Brief description of your project goes here</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="project-card" data-category="web">
+                    <div id="ish4" class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openProjectModal(3)">
+                                <a href="https://setora777777.github.io/rolls-Royse/">kirish</a>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Car cinema</div>
+                        <h3 class="project-title">Project 4</h3>
+                        <p class="project-description">Brief description of your project goes here</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 5 -->
+                <div class="project-card" data-category="design">
+                    <div id="ish5" class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openProjectModal(4)">
+                            <a href="https://setora777777.github.io/sensorika-nav/">kirish</a>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">Sensorika</div>
+                        <h3 class="project-title">Project 5</h3>
+                        <p class="project-description">Brief description of your project goes here</p>
+                    </div>
+                </div>
+
+                <!-- Project Card 6 -->
+                <div class="project-card" data-category="branding">
+                    <div id="ish6" class="project-image">
+                        <div class="project-overlay">
+                            <button class="project-btn" onclick="openProjectModal(5)">
+                            <a href="https://setora777777.github.io/hamster/">kirish</a>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-category">hamster</div>
+                        <h3 class="project-title">Project 6</h3>
+                        <p class="project-description">Brief description of your project goes here</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills & Expertise</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path d="M30 5L50 15V35L30 45L10 35V15L30 5Z" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Javscript</h3>
+                    <p>Interactive web features</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect x="10" y="10" width="40" height="40" rx="5" stroke="currentColor" stroke-width="2" />
+                            <path d="M20 25L30 35L40 25" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>Python</h3>
+                    <p>Efficient and reliable solutions</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="30" r="20" stroke="currentColor" stroke-width="2" />
+                            <path d="M30 15V30L40 35" stroke="currentColor" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3>HTML/CSS</h3>
+                    <p>Structured and clear content</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 88%"></div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <p class="contact-description">
+                        Have a project in mind? Let's create something amazing together. Feel free to reach out!
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <img class="fotrlogo" src="email.png" alt="">
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>sitoraltpv@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <img class="fotrlogo"  src="iphone.png" alt="">
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+998 95 661 02 10</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <img class="fotrlogo"  src="location.png" alt="">
+                            </div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Navoi, Uzbekistan</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://t.me/+UNVEWY8Takk1MTRi" class="social-link">Telegram</a>
+                        <a href="#" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Portfolio. All rights reserved.</p>
+                <p>Designed & Developed with ❤️Sitora</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="creature.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
